@@ -4,8 +4,16 @@
   "description": "A dark theme built on the Firewatch palette.",
   "version": "0.1.6",
   "publisher": "your-name",
-  "engines": { "vscode": "^1.70.0" },
-  "categories": ["Themes"],
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test"
+  },
   "contributes": {
     "themes": [
       {

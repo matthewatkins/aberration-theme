@@ -1,0 +1,7 @@
+src/**
+test/**
+docs/**
+build.mjs
+.vscode/**
+.gitignore
+**/*.vsix
