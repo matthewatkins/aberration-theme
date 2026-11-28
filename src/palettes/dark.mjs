@@ -1,6 +1,6 @@
 // Aberration (dark). Every colour the theme uses, named by the job it does.
 export default {
-  "meta.name": "Aberration",
+  "meta.name": "Aberration Dark",
   "meta.type": "dark",
 
   "bg.edge": "#0D0F13",

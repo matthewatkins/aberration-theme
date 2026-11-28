@@ -22,6 +22,6 @@ test("text on selection ≥ 7:1", () => assert.ok(contrast(light["fg.text"], lig
 test("package.json registers both themes", () => {
   const pkg = JSON.parse(readFileSync(new URL("../package.json", import.meta.url)));
   const themes = pkg.contributes.themes;
-  assert.deepStrictEqual(themes.map(t => [t.label, t.uiTheme]), [["Aberration","vs-dark"],["Aberration Light","vs"]]);
+  assert.deepStrictEqual(themes.map(t => [t.label, t.uiTheme]), [["Aberration Dark","vs-dark"],["Aberration Light","vs"]]);
   for (const t of themes) assert.ok(existsSync(new URL(`../${t.path}`, import.meta.url)), t.path);
 });

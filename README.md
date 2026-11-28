@@ -2,7 +2,7 @@
 
 Dark and light color themes for VS Code, built on the Aberrant Engineering palette: a green-tinted cream, near-black, and the amber, orange and red thermal stripes, with blue, teal and green.
 
-- **Aberration**: a dark theme on calm blue-grey backgrounds.
+- **Aberration Dark**: a dark theme on calm blue-grey backgrounds.
 - **Aberration Light**: a light theme on the brand's cream.
 
 <!-- Screenshots coming soon. -->

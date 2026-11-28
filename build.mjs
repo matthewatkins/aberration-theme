@@ -6,7 +6,7 @@ import dark from "./src/palettes/dark.mjs";
 import light from "./src/palettes/light.mjs";
 
 export const targets = [
-  { palette: dark, file: "themes/aberration-color-theme.json" },
+  { palette: dark, file: "themes/aberration-dark-color-theme.json" },
   { palette: light, file: "themes/aberration-light-color-theme.json" },
 ];
 

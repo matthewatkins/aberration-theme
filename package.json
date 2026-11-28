@@ -1,6 +1,6 @@
 {
   "name": "aberration-theme",
-  "displayName": "Aberration",
+  "displayName": "Aberration Theme",
   "description": "Dark and light themes built on the Aberrant Engineering palette.",
   "version": "0.1.6",
   "publisher": "aberrant-engineering",
@@ -25,9 +25,9 @@
   "contributes": {
     "themes": [
       {
-        "label": "Aberration",
+        "label": "Aberration Dark",
         "uiTheme": "vs-dark",
-        "path": "./themes/aberration-color-theme.json"
+        "path": "./themes/aberration-dark-color-theme.json"
       },
       {
         "label": "Aberration Light",
