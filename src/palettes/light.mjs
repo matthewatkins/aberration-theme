@@ -7,7 +7,7 @@ export default {
   "bg.editor": "#EEFCDC",
   "bg.sidebar": "#E8F6D6",
   "bg.raised": "#E4F2D2",
-  "bg.hover": "#E5F3D3",
+  "bg.hover": "#DDECCB",
   "bg.active": "#D5E5C2",
 
   "fg.text": "#1D1D1B",
