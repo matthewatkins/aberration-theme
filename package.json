@@ -20,6 +20,11 @@
         "label": "Aberration",
         "uiTheme": "vs-dark",
         "path": "./themes/aberration-color-theme.json"
+      },
+      {
+        "label": "Aberration Light",
+        "uiTheme": "vs",
+        "path": "./themes/aberration-light-color-theme.json"
       }
     ]
   }
