@@ -15,3 +15,16 @@ test("icon source uses only brand colours", () => {
   const hexes = new Set(svg.match(/#[0-9A-Fa-f]{6}/g).map((h) => h.toUpperCase()));
   assert.deepStrictEqual([...hexes].sort(), ["#191918", "#D78E38", "#E76725", "#EA2D3A"]);
 });
+
+const pkg = JSON.parse(readFileSync(file("package.json")));
+const repo = "https://github.com/matthewatkins/aberration-theme";
+
+test("registry metadata", () => {
+  assert.deepStrictEqual(pkg.repository, { type: "git", url: `${repo}.git` });
+  assert.equal(pkg.homepage, `${repo}#readme`);
+  assert.deepStrictEqual(pkg.bugs, { url: `${repo}/issues` });
+  assert.equal(pkg.icon, "images/icon.png");
+  assert.deepStrictEqual(pkg.galleryBanner, { color: "#191918", theme: "dark" });
+  assert.equal(pkg.publisher, "aberrant-engineering");
+  assert.ok(!pkg.scripts.package.includes("--allow-missing-repository"));
+});

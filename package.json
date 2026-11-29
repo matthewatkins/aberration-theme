@@ -1,10 +1,23 @@
 {
   "name": "aberration-theme",
   "displayName": "Aberration Theme",
-  "description": "Dark and light themes built on the Aberrant Engineering palette.",
+  "description": "Dark and light themes in the Aberrant Engineering palette: green-tinted cream, amber, orange and red, on calm blue-grey or cream backgrounds.",
   "version": "0.1.6",
   "publisher": "aberrant-engineering",
   "license": "MIT",
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#191918",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/matthewatkins/aberration-theme.git"
+  },
+  "homepage": "https://github.com/matthewatkins/aberration-theme#readme",
+  "bugs": {
+    "url": "https://github.com/matthewatkins/aberration-theme/issues"
+  },
   "engines": {
     "vscode": "^1.70.0"
   },
@@ -15,12 +28,18 @@
     "theme",
     "dark",
     "light",
-    "color-theme"
+    "color-theme",
+    "cream",
+    "amber",
+    "warm",
+    "aberrant",
+    "aberration"
   ],
   "scripts": {
     "build": "node build.mjs",
     "test": "node --test",
-    "package": "pnpm dlx @vscode/vsce package --no-dependencies --allow-missing-repository"
+    "package": "pnpm dlx @vscode/vsce package --no-dependencies",
+    "icon": "node scripts/icon.mjs"
   },
   "contributes": {
     "themes": [
