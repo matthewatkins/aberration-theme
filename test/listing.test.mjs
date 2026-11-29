@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 
 const file = (p) => new URL(`../${p}`, import.meta.url);
 
@@ -28,3 +28,11 @@ test("registry metadata", () => {
   assert.equal(pkg.publisher, "aberrant-engineering");
   assert.ok(!pkg.scripts.package.includes("--allow-missing-repository"));
 });
+
+test("readme images exist", () => {
+  const md = readFileSync(file("README.md"), "utf8").replace(/<!--[\s\S]*?-->/g, "");
+  for (const [, src] of md.matchAll(/!\[[^\]]*\]\(([^)\s]+)/g))
+    if (!/^https?:/.test(src)) assert.ok(existsSync(file(src)), src);
+});
+test("changelog covers the current version", () =>
+  assert.match(readFileSync(file("CHANGELOG.md"), "utf8"), new RegExp(`## ${pkg.version.replace(/\./g, "\\.")}`)));
