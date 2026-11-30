@@ -13,7 +13,7 @@ Dark and light color themes for VS Code in the Aberrant Engineering palette. The
 ## Install
 
 1. Open the Extensions view in VS Code (or VSCodium, Cursor, Windsurf and other editors that use [Open VSX](https://open-vsx.org/)).
-2. Search for **Aberration** and install it, or run `ext install aberrant-engineering.aberration-theme` from Quick Open.
+2. Search for **Aberration** and install it, or run `ext install aberrantengineering.aberration-theme` from Quick Open.
 3. Run **Preferences: Color Theme** and pick **Aberration Dark** or **Aberration Light**.
 
 ## Palette
