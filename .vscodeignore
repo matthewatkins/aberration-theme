@@ -6,3 +6,6 @@ build.mjs
 .gitignore
 **/*.vsix
 .superpowers/**
+scripts/**
+images/icon.svg
+images/screenshots/**
