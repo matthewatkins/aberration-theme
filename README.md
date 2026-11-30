@@ -1,6 +1,6 @@
 # Aberration
 
-Dark and light color themes for VS Code in the Aberrant Engineering palette. The text is a green-tinted cream. The accents are amber, orange and red, like the brand's thermal stripes, with blue, teal and green for the rest of your code. Syntax colors stay at full strength and comments stay quiet, so the code reads first.
+Dark and light color themes for VS Code in the Aberrant Engineering palette. The text is a green-tinted cream. The accents are amber, orange and red, like the brand's thermal stripes, with blue, teal and green for the rest of your code. Syntax colors are strong and comments stay quiet, so the code reads first.
 
 ## Themes
 
@@ -25,12 +25,12 @@ Screenshots: capture them into images/screenshots/, then remove this comment.
 | Color | Hex | Used for |
 | --- | --- | --- |
 | Cream | `#EEFCDC` | Dark text, light background |
-| Near Black | `#191918` | Brand base |
+| Near Black | `#191918` | Icon and store banner |
 | Amber | `#D78E38` | Cursor, find matches, buttons, active tabs |
 | Orange | `#E76725` | Numbers and constants |
 | Red | `#EA2D3A` | Errors, deletions |
 | Blue | `#4D89C4` | Functions |
-| Teal | `#44A8B6` | Declarations and types |
+| Teal | `#44A8B6` | Declarations (types use a lighter teal) |
 | Green | `#5AB977` | Strings, additions |
 
 These are the Dark values. Light uses darker shades of the same hues.
