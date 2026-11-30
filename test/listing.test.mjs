@@ -25,7 +25,7 @@ test("registry metadata", () => {
   assert.deepStrictEqual(pkg.bugs, { url: `${repo}/issues` });
   assert.equal(pkg.icon, "images/icon.png");
   assert.deepStrictEqual(pkg.galleryBanner, { color: "#191918", theme: "dark" });
-  assert.equal(pkg.publisher, "aberrant-engineering");
+  assert.equal(pkg.publisher, "aberrantengineering");
   assert.ok(!pkg.scripts.package.includes("--allow-missing-repository"));
 });
 
