@@ -7,12 +7,8 @@ Dark and light color themes for VS Code in the Aberrant Engineering palette. The
 - **Aberration Dark**: a calm blue-grey editor (`#111319`) with cream text. Keywords are gold, declarations teal, functions blue, strings green and numbers orange.
 - **Aberration Light**: the editor sits on the brand's cream (`#EEFCDC`) with near-black text. It uses the same hues, darkened just enough to read clearly on cream.
 
-<!--
-Screenshots: capture them into images/screenshots/, then remove this comment.
-
-![Aberration Dark](images/screenshots/dark.png)
-![Aberration Light](images/screenshots/light.png)
--->
+![Aberration Dark](images/screenshots/dark.jpg)
+![Aberration Light](images/screenshots/light.jpg)
 
 ## Install
 
